@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="tests.PaymentTest">
+        <methods>
+          <include name="logout"/>
+          <include name="validationOfReceiptTransactionType"/>
+          <include name="login"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.PaymentTest -->
+      <class name="tests.SalesTest">
+        <methods>
+          <include name="validationOfReadSalesVoucher"/>
+          <include name="validationOfDeleteSales"/>
+          <include name="validationOfItemSection"/>
+          <include name="logout"/>
+          <include name="selectVoucherTest"/>
+          <include name="validationOfVoucherTypePartyLedger"/>
+          <include name="login"/>
+          <include name="validationOfCreateSales"/>
+          <include name="validationOfUpdateSales"/>
+          <include name="tearDown"/>
+          <include name="createSalesVoucherFillingAllFields"/>
+          <include name="validationOfCreateSalesWithMandatoryFieldAndUpdateFromPdfPg"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.SalesTest -->
+      <class name="tests.ReceiptTest">
+        <methods>
+          <include name="validationOfSelectVoucherTypePartyAmount"/>
+          <include name="validationOfDeleteReceipt"/>
+          <include name="validationOfFilterVoucherType"/>
+          <include name="validationOfUpdateReceipt"/>
+          <include name="logout"/>
+          <include name="validationOfCreateReceiptMandatoryOnly"/>
+          <include name="validationOfReceiptTransactionType"/>
+          <include name="login"/>
+          <include name="validationOfReadReceiptVoucher"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.ReceiptTest -->
+      <class name="tests.SalesOrderTest">
+        <methods>
+          <include name="validationOfUpdateSalesOrder"/>
+          <include name="validationOfVoucherTypePartyLedger"/>
+          <include name="validationOfDeleteSalesOrder"/>
+          <include name="logout"/>
+          <include name="validationOfReadSalesOrderVoucher"/>
+          <include name="validationOfItemSection"/>
+          <include name="createSalesOrderVoucherFillingAllFields"/>
+          <include name="login"/>
+          <include name="validationOfCreateSalesOrder"/>
+          <include name="validationOfCreateSalesOrderWithMandatoryFieldAndUpdateFromPdfPg"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.SalesOrderTest -->
+      <class name="tests.PurchaseTest">
+        <methods>
+          <include name="validationOfItemSection"/>
+          <include name="validationOfPurchaseWithMandatoryFieldAndUpdateFromPdfPg"/>
+          <include name="logout"/>
+          <include name="validationOfDeletePurchase"/>
+          <include name="validationOfReadPurchaseVoucher"/>
+          <include name="validationOfUpdatePurchase"/>
+          <include name="createPurchaseVoucherFillingAllFields"/>
+          <include name="login"/>
+          <include name="validationOfVoucherTypePartyLedger"/>
+          <include name="validationOfCreatePurchase"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.PurchaseTest -->
+      <class name="tests.PurchaseOrderTest">
+        <methods>
+          <include name="validationOfDeletePurchaseOrder"/>
+          <include name="createPurchaseOrderVoucherFillingAllFields"/>
+          <include name="validationOfReadPurchaseOrderVoucher"/>
+          <include name="logout"/>
+          <include name="validationOfUpdatePurchaseOrder"/>
+          <include name="validationOfVoucherTypePartyLedger"/>
+          <include name="login"/>
+          <include name="validationOfCreatePurchaseOrder"/>
+          <include name="validationOfItemSection"/>
+          <include name="tearDown"/>
+          <include name="validationOfPurchaseOrderWithMandatoryFieldAndUpdateFromPdfPg"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.PurchaseOrderTest -->
+      <class name="tests.PartiesTest">
+        <methods>
+          <include name="validationOfFinancialYearDurationChanger"/>
+          <include name="validationOfNameAmountSort"/>
+          <include name="validationOfSearchingParties"/>
+          <include name="validationOfCallCreateEntrySetReminder"/>
+          <include name="validationOfReadParties"/>
+          <include name="logout"/>
+          <include name="login"/>
+          <include name="validationOfPartyInfoLocationPdf"/>
+          <include name="validationOfQtyLastDateSort"/>
+          <include name="tearDown"/>
+          <include name="validationOfSummaryLedgerVoucherItemsNotes"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.PartiesTest -->
+      <class name="tests.ItemTest">
+        <methods>
+          <include name="sortValidation"/>
+          <include name="validationOfSearchItem"/>
+          <include name="logout"/>
+          <include name="validationOfReadingInsideItem"/>
+          <include name="validationOfViewingItemMajorAndSubGroups" invocation-numbers="0"/>
+          <include name="login"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.ItemTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
